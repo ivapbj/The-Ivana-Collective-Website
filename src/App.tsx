@@ -173,13 +173,40 @@ function AppContent() {
   };
 
   return (
-    <div className="relative isolate z-[1] min-h-screen selection:bg-[#B9D8CE]/20 selection:text-[#F4F5F1] text-[#F4F5F1]">
+    <div data-cookie-visible={showCookieConsent ? "true" : undefined} className="relative isolate z-[1] min-h-screen selection:bg-[#B9D8CE]/20 selection:text-[#F4F5F1] text-[#F4F5F1]">
       <PageBackground path={currentPath} />
       {/* Fine grain layout overlay */}
       <div className="fine-grain-overlay" />
 
       {/* Sticky Top Header */}
       <Header onScheduleCall={handleScheduleGeneral} />
+
+      {/* Cookie Consent banner (high fidelity compliance detail) */}
+      {showCookieConsent && (
+        <div 
+          id="cookie-consent-bar"
+          className="
+            relative z-40 mx-4 mt-24 max-w-7xl sm:mx-6 lg:mx-auto 
+            bg-[#0D2623] border border-white/10 rounded-2xl p-3 sm:p-4 shadow-2xl flex flex-wrap items-center gap-3 text-left
+            animate-in slide-in-from-bottom-8 duration-500
+          "
+        >
+          <div className="space-y-1">
+            <h5 className="font-mono text-[9px] tracking-wider text-[#7CA99B] uppercase font-bold">DIGITAL PRIVACY MARKUP</h5>
+            <p className="text-base text-[#B8C6C1] leading-relaxed">
+              We leverage cookies to benchmark custom SEO strategies and compile organic interface audits securely.
+            </p>
+          </div>
+          <div className="flex shrink-0 justify-end">
+            <button 
+              onClick={() => setShowCookieConsent(false)}
+              className="min-h-11 px-3 rounded bg-[#F4F5F1] text-[#061C1A] hover:bg-[#B9D8CE] font-mono text-[9px] uppercase tracking-wider font-semibold cursor-pointer transition-colors"
+            >
+              Accept
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Conditional router screen */}
       <main className="min-h-screen route-content"><div className="route-content__page">
@@ -305,32 +332,7 @@ function AppContent() {
         onClose={() => setSelectedArticle(null)} 
       />
 
-      {/* Cookie Consent banner (high fidelity compliance detail) */}
-      {showCookieConsent && (
-        <div 
-          id="cookie-consent-bar"
-          className="
-            fixed bottom-4 left-4 right-4 md:left-auto md:right-4 md:max-w-md z-[80] 
-            bg-[#0D2623] border border-white/10 rounded-2xl p-3 sm:p-4 shadow-2xl flex flex-wrap items-center gap-3 text-left
-            animate-in slide-in-from-bottom-8 duration-500
-          "
-        >
-          <div className="space-y-1">
-            <h5 className="font-mono text-[9px] tracking-wider text-[#7CA99B] uppercase font-bold">DIGITAL PRIVACY MARKUP</h5>
-            <p className="text-base text-[#B8C6C1] leading-relaxed">
-              We leverage cookies to benchmark custom SEO strategies and compile organic interface audits securely.
-            </p>
-          </div>
-          <div className="flex shrink-0 justify-end">
-            <button 
-              onClick={() => setShowCookieConsent(false)}
-              className="min-h-11 px-3 rounded bg-[#F4F5F1] text-[#061C1A] hover:bg-[#B9D8CE] font-mono text-[9px] uppercase tracking-wider font-semibold cursor-pointer transition-colors"
-            >
-              Accept
-            </button>
-          </div>
-        </div>
-      )}
+
     </div>
   );
 }

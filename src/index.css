@@ -58,3 +58,16 @@ p.text-xs, p.text-sm, li.text-xs, li.text-sm { font-size: 1rem; line-height: 1.6
 h1, h2, h3, h4, p, li { overflow-wrap: anywhere; }
 input, textarea, select { font-size: max(1rem, 1em); max-width: 100%; }
 :focus-visible { outline: 2px solid #b9d8ce; outline-offset: 3px; }
+
+/* Let larger user-selected text reflow on narrow screens. */
+@media (max-width: 767px) {
+  .route-content :is(.grid, .flex) > *, footer :is(.grid, .flex) > * { min-width: 0; }
+  .route-content :is(button, a), footer :is(button, a) { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .route-content p, .route-content li, .route-content span, footer a { overflow-wrap: anywhere; }
+  #header-navigation > div { gap: .5rem; }
+  #brand-wordmark { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+  #mobile-menu-toggle { flex: 0 0 auto; }
+  #interactive-preview label { flex-wrap: wrap; }
+  .case-study-crumbs { flex-wrap: wrap; }
+  .case-study-crumbs span { overflow-wrap: anywhere; min-width: 0; }
+}

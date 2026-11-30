@@ -266,3 +266,11 @@
   outline-offset: 4px;
   border-radius: 2px;
 }
+
+@media (max-width: 767px) {
+  /* The notice occupies space above the hero while visible. */
+  [data-cookie-visible="true"] .route-content__page .home-page > #hero {
+    min-height: auto;
+    padding-top: 2rem;
+  }
+}

@@ -56,7 +56,7 @@ export const PROJECTS_DATA: Project[] = [
     industry: "Nonprofit & Community Micro-Business Support",
     services: ["Web Design", "Grants & Programs Hub", "Technical Assistance Portal"],
     title: "Empowering Western MA micro-businesses and local entrepreneurs with accessible grants and business education.",
-    description: "Designed and built an intuitive, community-first digital platform for Legacy Economic Development Corporation in Springfield, MA. Created clear pathways for micro-entrepreneurs to easily discover grant opportunities, register for business education workshops, and access 1-on-1 technical assistance.",
+    description: "Historical project: designed and built a community-first digital platform for Legacy Economic Development Corporation in Springfield, MA. The current website may have changed since this work. Created clear pathways for micro-entrepreneurs to easily discover grant opportunities, register for business education workshops, and access 1-on-1 technical assistance.",
     results: [
       "Centralized grant & technical assistance portal",
       "Resources for Western MA entrepreneurs",
@@ -64,7 +64,6 @@ export const PROJECTS_DATA: Project[] = [
     ],
     imageName: "legacy_economic_mockup",
     imageUrl: "/images/agency-economic-mockup.png",
-    websiteUrl: "https://legacyedc.org",
     accentColor: "#123B35"
   },
   {

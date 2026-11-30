@@ -26,7 +26,7 @@ export default function ServicesOverview({ onScheduleCall }: { onScheduleCall: (
         <p className="text-base leading-relaxed text-[#B8C6C1]">{service.description}</p>
         <p className="text-base leading-relaxed text-[#B8C6C1]">{service.items}</p>
         <p className="font-semibold text-[#B9D8CE]">{service.price}</p>
-        <Link href={service.href} className="mt-auto inline-flex min-h-11 max-w-full items-center gap-2 font-semibold text-[#F4F5F1] underline underline-offset-4">{service.action}<ArrowRight size={18} aria-hidden="true" /></Link>
+        <Link href={service.href} className="service-card-link mt-auto inline-flex min-h-11 max-w-full items-center gap-2 font-semibold text-[#F4F5F1] underline underline-offset-4">{service.action}<ArrowRight size={18} aria-hidden="true" /></Link>
       </section>)}
     </div>
     <div className="mt-14 rounded-3xl border border-white/10 bg-[#0A2C28]/60 p-6 text-center sm:p-10">

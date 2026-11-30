@@ -258,3 +258,11 @@
 .route-content__page .pricing-page [class*="bg-[#061c1a]"] [class*="text-[#7ca99b]"] {
   color: #245347 !important;
 }
+
+/* Service links remain clear against ivory panels, including keyboard focus. */
+.route-content__page .service-card-link:hover { color: #245347 !important; }
+.route-content__page .service-card-link:focus-visible {
+  outline: 3px solid #245347;
+  outline-offset: 4px;
+  border-radius: 2px;
+}

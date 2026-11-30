@@ -45,7 +45,7 @@ export default function ConciseHome({ onScheduleCall }: { onScheduleCall: () => 
             ["Social Media & Email Marketing", "Branded content and email campaigns for your business.", "Explore current packages", "/services/content-growth"],
             ["Website Maintenance & Support", "Ongoing care, updates and technical help.", "View available plans", "/services/website-maintenance"],
           ].map(([title, description, price, href]) => <article key={title} className="flex min-w-0 flex-col items-start gap-4 rounded-2xl border border-white/10 bg-[#061C1A]/50 p-6">
-            <h3 className="font-serif text-2xl">{title}</h3><p className="text-base leading-relaxed text-[#D4DEDA]">{description}</p><p className="font-semibold text-[#B9D8CE]">{price}</p><Link href={href} className="mt-auto inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4">Explore service <ArrowRight size={16} aria-hidden="true" /></Link>
+            <h3 className="font-serif text-2xl">{title}</h3><p className="text-base leading-relaxed text-[#B8C6C1]">{description}</p><p className="font-semibold text-[#B9D8CE]">{price}</p><Link href={href} className="service-card-link mt-auto inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4">Explore service <ArrowRight size={16} aria-hidden="true" /></Link>
           </article>)}
         </div>
       </div>

@@ -60,7 +60,7 @@ export default function AboutPage({ onScheduleCall }: AboutPageProps) {
               <p className="font-mono text-[10px] tracking-wider uppercase text-[#B9D8CE] font-semibold">
                 Ivana · Full-Stack Developer
               </p>
-              <p className="text-[11px] text-[#E6EAE7] font-light">
+              <p className="text-[11px] text-[#B8C6C1] font-light">
                 Founder, The Ivana Collective
               </p>
             </div>
@@ -207,7 +207,7 @@ export default function AboutPage({ onScheduleCall }: AboutPageProps) {
             <h2 className="font-serif text-2xl md:text-3xl text-[#F4F5F1] font-normal">
               Ready to create a functioning business tool for your brand?
             </h2>
-            <p className="text-xs md:text-sm text-[#E6EAE7] leading-relaxed font-light">
+            <p className="text-xs md:text-sm text-[#B8C6C1] leading-relaxed font-light">
               Book a free consultation call. We&apos;ll discuss your vision, audit your current visibility, and map out the exact digital tools to help your business grow.
             </p>
           </div>

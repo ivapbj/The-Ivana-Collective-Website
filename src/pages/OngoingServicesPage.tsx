@@ -2,6 +2,7 @@ import React from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import SeoMeta from "../components/SeoMeta";
 import ServicePricing from "../components/ServicePricing";
+import MaintenancePlans from "../components/MaintenancePlans";
 import { Link } from "../context/NavigationContext";
 
 type Offering = "website-redesign" | "website-maintenance";
@@ -51,7 +52,7 @@ const offerings = {
     caseTitle: "Support shaped around real businesses",
     caseText: "Businesses such as LaBoy Properties and Llanos Electrolysis have changing listings, service information and website needs. Ongoing support helps keep their digital presence aligned with day-to-day operations. Maintenance coverage and turnaround times are defined in each service agreement.",
     faqs: [
-      ["What is included in monthly website maintenance?", "Coverage depends on your platform and service plan. Typical work may include routine updates, checks, troubleshooting and agreed content changes. We'll confirm the specific scope before starting."],
+      ["What is included in monthly website maintenance?", "Coverage depends on your platform and plan. Essential WordPress Care includes hosting, software updates, backups and monitoring; content edits are not included. Other plans offer agreed updates and support."],
       ["Can you maintain a website you did not build?", "Often, yes. We first review the hosting, platform, access and current condition of the site to determine a safe support approach."],
       ["Can I request changes as my business grows?", "Yes. Maintenance and ongoing development can support changes to services, business hours, content, forms and other website needs. Larger feature requests may require a separate quote."]
     ]
@@ -98,7 +99,7 @@ export default function OngoingServicesPage({ offering, onScheduleCall }: Props)
           ))}
         </div>
       </section>
-      {offering === "website-maintenance" ? <ServicePricing title="Essential Website Maintenance" price="$99 / month" description="A monthly website care option with hosting included. Your agreement spells out the care and support for your site." details={["Hosting included in the Essential plan", "Routine updates, backups, security checks and content changes depend on your agreed scope", "New features, major redesigns and additional development are quoted separately"]} onScheduleCall={onScheduleCall} /> : <ServicePricing title="Website redesign" price="Custom project quote" description="The price depends on the existing site, content, functionality and migration needs. Your proposal will set out the scope and one-time investment." details={["Review of your current website and priorities", "Agreed redesign and launch work", "Hosting and ongoing maintenance are confirmed separately"]} onScheduleCall={onScheduleCall} />}
+      {offering === "website-maintenance" ? <MaintenancePlans /> : <ServicePricing title="Website redesign" price="Custom project quote" description="The price depends on the existing site, content, functionality and migration needs. Your proposal will set out the scope and one-time investment." details={["Review of your current website and priorities", "Agreed redesign and launch work", "Hosting and ongoing maintenance are confirmed separately"]} onScheduleCall={onScheduleCall} />}
       <section aria-labelledby="experience" className="my-12 rounded-3xl border border-[#B9D8CE]/20 bg-[#123B35]/70 p-8 md:p-12">
         <p className="font-mono text-xs uppercase tracking-widest text-[#B9D8CE]">REAL BUSINESS EXPERIENCE</p>
         <h2 id="experience" className="mb-4 mt-5 font-serif text-3xl text-[#F4F5F1]">{page.caseTitle}</h2>

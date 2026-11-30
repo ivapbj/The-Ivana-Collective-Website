@@ -1,5 +1,6 @@
 import React from "react";
 import SeoMeta from "../components/SeoMeta";
+import MaintenancePlans from "../components/MaintenancePlans";
 import { BOOKING_CALENDAR_URL } from "../data";
 
 const buttonPrimary =
@@ -277,36 +278,7 @@ export default function PricingPage() {
         </p>
       </section>
 
-      <section id="maintenance" className="scroll-mt-28 border-t border-white/10 py-14 sm:py-16">
-        <SectionIntro
-          eyebrow="02 · Ongoing care"
-          title="Website Maintenance & Support"
-          subtitle="Keep your website secure, updated, and performing at its best."
-        />
-        <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(250px,0.42fr)]">
-          <PriceCard
-            name="Essential Website Maintenance"
-            price="$99"
-            period="per month"
-            description="An ongoing care option for businesses that want help looking after their website."
-            features={["Website hosting included"]}
-            note="Your proposal will spell out the care, update, and support scope for your specific website."
-            href={BOOKING_CALENDAR_URL}
-            cta="Schedule a Call"
-            highlighted
-          />
-          <aside className="rounded-2xl border border-white/10 bg-[#0D2623]/35 p-6 sm:p-7">
-            <h3 className="font-serif text-2xl text-[#F4F5F1]">Need more hands-on support?</h3>
-            <p className="mt-3 text-sm leading-6 text-[#B8C6C1]">
-              Additional updates, technical help, and ongoing website care can be scoped to your
-              platform and needs.
-            </p>
-            <a className={buttonSecondary + " mt-6 w-full"} href={BOOKING_CALENDAR_URL} target="_blank" rel="noreferrer">
-              Schedule a Call
-            </a>
-          </aside>
-        </div>
-      </section>
+      <div id="maintenance" className="scroll-mt-28"><MaintenancePlans /></div>
 
       <section id="social-media" className="scroll-mt-28 border-t border-white/10 py-14 sm:py-16">
         <SectionIntro

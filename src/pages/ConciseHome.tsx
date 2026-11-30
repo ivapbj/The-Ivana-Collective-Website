@@ -14,11 +14,11 @@ export default function ConciseHome({ onScheduleCall }: { onScheduleCall: () => 
     <section id="hero" className="relative z-40 min-h-[72vh] flex items-center px-5 pt-28 pb-16 overflow-hidden">
       <div className="relative z-40 max-w-4xl mx-auto w-full">
         <p className="font-mono text-xs tracking-[.2em] uppercase text-[#B9D8CE]">The Ivana Collective</p>
-        <h1 className="mt-5 max-w-2xl font-serif text-[clamp(3rem,7vw,6rem)] leading-[.98]">Websites built to <span id="home-grow-word" className="home-grow-word">grow</span> with your business.</h1>
-        <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#E0EBE5]">We help small businesses look professional online, show up when people search, and make it easy for customers to reach out.</p>
+        <h1 className="mt-5 max-w-2xl font-serif text-[clamp(3rem,7vw,6rem)] leading-[.98]">Custom Websites. Intelligent Technology. Real Business Growth.</h1>
+        <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#E0EBE5]">We design and develop websites, custom software, and digital growth solutions to help businesses work smarter and reach more customers.</p>
         <div className="mt-9 flex flex-col sm:flex-row gap-3">
-          <Link href="/website-generator" className="inline-flex justify-center items-center gap-2 min-h-12 px-6 rounded-xl bg-[#B9D8CE] text-[#061C1A] font-semibold">Try Live Website Preview <ArrowRight size={17}/></Link>
-          <Link href="/work" className="inline-flex justify-center items-center min-h-12 px-6 rounded-xl border border-[#B9D8CE] font-semibold">View My Work</Link>
+          <Link href="/website-generator" className="inline-flex justify-center items-center gap-2 min-h-12 px-6 rounded-xl bg-[#B9D8CE] text-[#061C1A] font-semibold">Create Your Free Website Preview <ArrowRight size={17}/></Link>
+          <Link href="/services" className="inline-flex justify-center items-center min-h-12 px-6 rounded-xl border border-[#B9D8CE] font-semibold">Explore Services &amp; Pricing</Link>
         </div>
       </div>
     </section>
@@ -31,6 +31,25 @@ export default function ConciseHome({ onScheduleCall }: { onScheduleCall: () => 
         Already have a website? Get a Free Website Check <ArrowRight size={15} aria-hidden="true" />
       </Link>
     </div>
+
+    <section className="relative z-10 bg-[#0D2623] px-5 py-20" aria-labelledby="home-services-heading">
+      <div className="mx-auto max-w-6xl">
+        <h2 id="home-services-heading" className="font-serif text-4xl">Professional Solutions. Transparent Pricing.</h2>
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#D4DEDA]">From your first website to custom business technology, explore solutions designed around your goals.</p>
+        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {[
+            ["Website Design & Development", "Professional websites and redesigns built for your business.", "Projects from $1,800", "/services/web-design"],
+            ["E-Commerce Development", "Online stores with the features your customers need.", "Projects from $1,999", "/services/ecommerce-websites"],
+            ["Custom Software & AI", "Dashboards, integrations and tools for your workflows.", "Custom project quote", "/services/custom-business-systems"],
+            ["SEO & Google Ads", "Help customers find your business through search.", "Pricing based on your needs", "/services/seo"],
+            ["Social Media & Email Marketing", "Branded content and email campaigns for your business.", "Explore current packages", "/services/content-growth"],
+            ["Website Maintenance & Support", "Ongoing care, updates and technical help.", "View available plans", "/services/website-maintenance"],
+          ].map(([title, description, price, href]) => <article key={title} className="flex min-w-0 flex-col items-start gap-4 rounded-2xl border border-white/10 bg-[#061C1A]/50 p-6">
+            <h3 className="font-serif text-2xl">{title}</h3><p className="text-base leading-relaxed text-[#D4DEDA]">{description}</p><p className="font-semibold text-[#B9D8CE]">{price}</p><Link href={href} className="mt-auto inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4">Explore service <ArrowRight size={16} aria-hidden="true" /></Link>
+          </article>)}
+        </div>
+      </div>
+    </section>
 
     <PortfolioShowcase onScheduleCall={onScheduleCall} />
 

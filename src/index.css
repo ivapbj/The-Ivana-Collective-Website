@@ -16,7 +16,6 @@ html {
 body {
   font-family: var(--font-sans);
   background-color: #061C1A;
-  overflow-x: hidden;
 }
 
 ::selection {
@@ -53,3 +52,9 @@ body {
   background: #1e5a51;
 }
 
+
+/* Keep readable body copy flexible as it wraps on smaller screens. */
+p.text-xs, p.text-sm, li.text-xs, li.text-sm { font-size: 1rem; line-height: 1.6; }
+h1, h2, h3, h4, p, li { overflow-wrap: anywhere; }
+input, textarea, select { font-size: max(1rem, 1em); max-width: 100%; }
+:focus-visible { outline: 2px solid #b9d8ce; outline-offset: 3px; }

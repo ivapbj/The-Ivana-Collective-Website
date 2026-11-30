@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import SeoMeta from "../components/SeoMeta";
+import ServicePricing from "../components/ServicePricing";
 import { Link } from "../context/NavigationContext";
 
 type Offering = "custom-business-systems" | "business-automation";
@@ -96,6 +97,7 @@ export default function SystemsServicesPage({ offering, onScheduleCall }: Props)
           ))}
         </div>
       </section>
+      <ServicePricing title={offering === "custom-business-systems" ? "Custom software and business systems" : "Business automation"} price="Custom project quote" description="A tailored estimate reflects your workflows, user roles, integrations and testing needs. Your written proposal confirms the one-time development investment and any ongoing support." details={["Discovery and agreed project scope", "Development and testing for the agreed features", "Third-party subscriptions, hosting and ongoing support are identified separately"]} onScheduleCall={onScheduleCall} />
       <section aria-labelledby="example" className="my-12 rounded-3xl border border-[#B9D8CE]/20 bg-[#123B35]/70 p-8 md:p-12">
         <p className="font-mono text-xs uppercase tracking-widest text-[#B9D8CE]">REAL PROJECT EXPERIENCE</p>
         <h2 id="example" className="mb-4 mt-5 font-serif text-3xl text-[#F4F5F1]">{page.exampleTitle}</h2>

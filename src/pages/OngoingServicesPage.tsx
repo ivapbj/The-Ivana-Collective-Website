@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import SeoMeta from "../components/SeoMeta";
+import ServicePricing from "../components/ServicePricing";
 import { Link } from "../context/NavigationContext";
 
 type Offering = "website-redesign" | "website-maintenance";
@@ -97,6 +98,7 @@ export default function OngoingServicesPage({ offering, onScheduleCall }: Props)
           ))}
         </div>
       </section>
+      {offering === "website-maintenance" ? <ServicePricing title="Essential Website Maintenance" price="$99 / month" description="A monthly website care option with hosting included. Your agreement spells out the care and support for your site." details={["Hosting included in the Essential plan", "Routine updates, backups, security checks and content changes depend on your agreed scope", "New features, major redesigns and additional development are quoted separately"]} onScheduleCall={onScheduleCall} /> : <ServicePricing title="Website redesign" price="Custom project quote" description="The price depends on the existing site, content, functionality and migration needs. Your proposal will set out the scope and one-time investment." details={["Review of your current website and priorities", "Agreed redesign and launch work", "Hosting and ongoing maintenance are confirmed separately"]} onScheduleCall={onScheduleCall} />}
       <section aria-labelledby="experience" className="my-12 rounded-3xl border border-[#B9D8CE]/20 bg-[#123B35]/70 p-8 md:p-12">
         <p className="font-mono text-xs uppercase tracking-widest text-[#B9D8CE]">REAL BUSINESS EXPERIENCE</p>
         <h2 id="experience" className="mb-4 mt-5 font-serif text-3xl text-[#F4F5F1]">{page.caseTitle}</h2>

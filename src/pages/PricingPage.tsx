@@ -8,51 +8,13 @@ const buttonSecondary =
   "inline-flex min-h-11 items-center justify-center rounded-lg border border-[#B9D8CE]/35 bg-[#0D2623] px-5 py-3 text-center text-sm font-semibold text-[#F4F5F1] transition-colors hover:border-[#B9D8CE] hover:bg-[#123B35] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B9D8CE]";
 
 const socialPlans = [
-  {
-    name: "Starter",
-    price: "$449",
-    platforms: "Choose 3 platforms",
-    content: ["4 short videos each month", "8 branded posts each month"],
-    note: "Choose three: Facebook, Instagram, TikTok, or Google Business Profile.",
-    highlighted: false,
-    cta: "Schedule a Call",
-  },
-  {
-    name: "Growth",
-    price: "$649",
-    platforms: "All 4 platforms",
-    content: ["5 short videos each month", "12 branded posts each month"],
-    note: "Facebook, Instagram, TikTok, and Google Business Profile.",
-    highlighted: true,
-    cta: "Schedule a Call",
-  },
-  {
-    name: "Local Authority",
-    price: "$949",
-    platforms: "All 4 platforms",
-    content: [
-      "10 short videos each month",
-      "18 branded posts each month",
-      "Mobile-friendly Link Hub mini-site while the package is active",
-    ],
-    note: "Premium content cadence and visibility support.",
-    highlighted: false,
-    cta: "Schedule a Call",
-  },
+  { name: "Social Starter", price: "$149", platforms: "Instagram, Facebook & TikTok", content: ["1 short video each month", "8 branded posts each month"], note: "Monthly assets are adapted across the included platforms.", highlighted: false, cta: "Schedule a Call" },
+  { name: "Social Growth", price: "$279", platforms: "Instagram, Facebook & TikTok", content: ["3 short videos each month", "8 branded posts each month"], note: "Monthly assets are adapted across the included platforms.", highlighted: true, cta: "Schedule a Call" },
+  { name: "Social Plus", price: "$429", platforms: "Instagram, Facebook & TikTok", content: ["5 short videos each month", "12 branded posts each month"], note: "Monthly assets are adapted across the included platforms.", highlighted: false, cta: "Schedule a Call" },
 ];
 
-const socialSetup = [
-  ["Instagram", "$149"],
-  ["Facebook", "$99"],
-  ["TikTok", "$149"],
-  ["Google Business Profile", "$249"],
-  ["All-four setup bundle", "$499"],
-];
-
-const emailPlans = [
-  { name: "Email Starter", price: "$99" },
-  { name: "Email Growth", price: "$179" },
-];
+const socialSetup = [["Instagram", "$125"], ["Facebook", "$125"], ["TikTok", "$99"], ["All three social platforms", "$349"], ["Google Business Profile (separate)", "$150"]];
+const emailPlans = [{ name: "Email Starter", price: "$99" }, { name: "Email Growth", price: "$179" }, { name: "Email Accelerator", price: "$379" }];
 
 type PlatformIconName = "google" | "instagram" | "tiktok" | "facebook" | "linkedin";
 
@@ -377,9 +339,7 @@ export default function PricingPage() {
               Commit to 6 Months. We’ll Waive Your Setup Fee.
             </h3>
             <p className="mt-2 max-w-3xl text-sm leading-6 text-[#B8C6C1]">
-              Choose an eligible six-month social media agreement and we’ll waive the setup fee for
-              the marketing accounts included in that package. Monthly service fees still apply;
-              shorter agreements use the standard setup fees listed below.
+              Monthly social plans require a three-month minimum. Choose a six-month agreement and the Instagram, Facebook and TikTok setup fees are waived. Monthly service fees still apply; Google Business Profile setup is separate.
             </p>
           </div>
           <span className="mt-4 inline-block shrink-0 rounded-full border border-[#B9D8CE]/20 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-[#B9D8CE] sm:mt-1">
@@ -396,12 +356,11 @@ export default function PricingPage() {
                 description={plan.platforms}
                 features={[
                   ...plan.content,
-                  "Content planning, captions, scheduling, and monthly review",
+                  "Content planning, captions, scheduling, and a monthly summary",
                   "Branded graphics with clear calls to action",
                 ]}
                 note={
-                  plan.note +
-                  " Content counts are unique monthly assets adapted for selected channels, not separate assets for each platform."
+                  plan.note + " Client provides footage; additional short videos are $49 each. Content counts are unique monthly assets, not separate assets per platform."
                 }
                 href={BOOKING_CALENDAR_URL}
                 cta={plan.cta}
@@ -413,8 +372,7 @@ export default function PricingPage() {
         <div className="mt-6 rounded-xl border border-white/10 p-5">
           <h3 className="font-serif text-xl text-[#F4F5F1]">One-time platform setup</h3>
           <p className="mt-1 text-sm leading-6 text-[#B8C6C1]">
-            Setup and profile optimization can also be purchased separately. The six-month waiver
-            applies to eligible package setup fees.
+            Setup can be purchased separately. The six-month waiver applies to Instagram, Facebook and TikTok setup fees; Google Business Profile is separate.
           </p>
           <ul className="mt-4 grid gap-2 text-sm text-[#D4DEDA] sm:grid-cols-2 lg:grid-cols-5">
             {socialSetup.map(([platform, price]) => (
@@ -445,7 +403,7 @@ export default function PricingPage() {
             included here by default.
           </p>
         </div>
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-3">
           {emailPlans.map((plan) => (
             <div key={plan.name}>
               <PriceCard

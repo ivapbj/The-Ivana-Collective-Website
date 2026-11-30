@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import SeoMeta from "../components/SeoMeta";
+import ServicePricing from "../components/ServicePricing";
 import { Link } from "../context/NavigationContext";
 
 /** Service descriptions only: named client case studies require separate approval. */
@@ -147,6 +148,7 @@ export default function CommerceWellnessPage({ topic, onScheduleCall }: Props) {
         </div>
       </section>
 
+      <ServicePricing title={topic === "ecommerce-websites" || topic === "woocommerce-development" ? "Online store development" : "Website development"} price={topic === "ecommerce-websites" ? "From $1,999 · one-time project" : topic === "woocommerce-development" ? "Custom quote for store work" : "From $1,800 · one-time project"} description="The final quote reflects your pages, catalog, integrations and the work your business needs. Your written proposal confirms the scope." details={["Design and development are scoped to your website", "Payment processing, platform subscriptions and third-party services are separate unless specified", "Hosting and ongoing maintenance are confirmed in your proposal"]} onScheduleCall={onScheduleCall} />
       <section aria-labelledby="questions" className="border-t border-white/10 py-14">
         <h2 id="questions" className="mb-8 font-serif text-3xl text-[#F4F5F1] md:text-4xl">Questions before we start</h2>
         <div className="max-w-4xl divide-y divide-white/10">

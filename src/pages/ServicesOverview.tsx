@@ -14,7 +14,7 @@ const services = [
 
 export default function ServicesOverview({ onScheduleCall }: { onScheduleCall: () => void }) {
   return <main className="relative z-10 mx-auto max-w-7xl px-4 py-24 sm:px-6 md:py-32 lg:px-8">
-    <SeoMeta title="Website Development, SEO & Business Technology Services" description="Explore website design, e-commerce, custom software, SEO, marketing and ongoing support from The Ivana Collective." canonicalPath="/services" breadcrumbs={[{name:"Home",item:"/"},{name:"Services",item:"/services"}]} />
+    <SeoMeta title="Website Development, SEO & Business Technology Services" description="Explore website design, e-commerce, custom software, SEO, marketing and ongoing support from The Ivana Collective." canonicalPath="/services" schema={{"@context":"https://schema.org","@type":"Service",name:"Website, Google and Social Media Help",provider:{"@type":"ProfessionalService",name:"The Ivana Collective"},description:"Practical help with websites, Google search, social media and ongoing website care.",areaServed:"US"}} breadcrumbs={[{name:"Home",item:"/"},{name:"Services",item:"/services"}]} />
     <div className="mb-14 max-w-4xl">
       <p className="font-mono uppercase tracking-widest text-[#B9D8CE]">How we can help</p>
       <h1 className="mt-4 font-serif text-[clamp(2.25rem,5vw,3rem)] leading-tight">Everything Your Business Needs to Grow Online</h1>
@@ -23,7 +23,7 @@ export default function ServicesOverview({ onScheduleCall }: { onScheduleCall: (
     <div className="grid gap-5 md:grid-cols-2">
       {services.map(service => <section id={service.id} key={service.id} className="min-w-0 scroll-mt-28 rounded-3xl border border-white/10 bg-[#0D2623]/70 p-6 sm:p-8 flex flex-col items-start gap-4">
         <h2 className="font-serif text-3xl leading-tight">{service.title}</h2>
-        <p className="text-base leading-relaxed text-[#D4DEDA]">{service.description}</p>
+        <p className="text-base leading-relaxed text-[#B8C6C1]">{service.description}</p>
         <p className="text-base leading-relaxed text-[#B8C6C1]">{service.items}</p>
         <p className="font-semibold text-[#B9D8CE]">{service.price}</p>
         <Link href={service.href} className="mt-auto inline-flex min-h-11 max-w-full items-center gap-2 font-semibold text-[#F4F5F1] underline underline-offset-4">{service.action}<ArrowRight size={18} aria-hidden="true" /></Link>

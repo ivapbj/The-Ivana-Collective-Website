@@ -311,13 +311,13 @@ function AppContent() {
           id="cookie-consent-bar"
           className="
             fixed bottom-4 left-4 right-4 md:left-auto md:right-4 md:max-w-md z-[80] 
-            bg-[#0D2623] border border-white/10 rounded-2xl p-3 sm:p-4 shadow-2xl flex items-center gap-3 text-left
+            bg-[#0D2623] border border-white/10 rounded-2xl p-3 sm:p-4 shadow-2xl flex flex-wrap items-center gap-3 text-left
             animate-in slide-in-from-bottom-8 duration-500
           "
         >
           <div className="space-y-1">
             <h5 className="font-mono text-[9px] tracking-wider text-[#7CA99B] uppercase font-bold">DIGITAL PRIVACY MARKUP</h5>
-            <p className="text-[11px] text-[#B8C6C1] leading-relaxed">
+            <p className="text-base text-[#B8C6C1] leading-relaxed">
               We leverage cookies to benchmark custom SEO strategies and compile organic interface audits securely.
             </p>
           </div>

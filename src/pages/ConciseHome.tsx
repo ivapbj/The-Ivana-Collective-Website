@@ -14,7 +14,7 @@ export default function ConciseHome({ onScheduleCall }: { onScheduleCall: () => 
     <section id="hero" className="relative z-40 min-h-[72vh] flex items-center px-5 pt-28 pb-16 overflow-hidden">
       <div className="relative z-40 max-w-4xl mx-auto w-full">
         <p className="font-mono text-xs tracking-[.2em] uppercase text-[#B9D8CE]">The Ivana Collective</p>
-        <h1 className="mt-5 max-w-2xl font-serif text-[clamp(3rem,7vw,6rem)] leading-[.98]">Custom Websites. Intelligent Technology. Real Business Growth.</h1>
+        <h1 className="mt-5 max-w-2xl font-serif text-[clamp(2rem,4.5vw,4rem)] leading-[.98]">Custom Websites. Intelligent Technology. Real Business Growth.</h1>
         <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#E0EBE5]">We design and develop websites, custom software, and digital growth solutions to help businesses work smarter and reach more customers.</p>
         <div className="mt-9 flex flex-col sm:flex-row gap-3">
           <Link href="/website-generator" className="inline-flex justify-center items-center gap-2 min-h-12 px-6 rounded-xl bg-[#B9D8CE] text-[#061C1A] font-semibold">Create Your Free Website Preview <ArrowRight size={17}/></Link>
